@@ -105,9 +105,9 @@ def pH757v(x):
 def pH7_5_p(x):       #conventional
     a = 7 - 1.6*x 
     if a>7:
-        a=a
-    else:
         a=7
+    else:
+        a=a
     return a
 @jit('f8(f8)', nopython=True)
 def pH5_p(x):       # assume Tmem79 KO mice
